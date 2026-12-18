@@ -68,7 +68,7 @@
         "test": "vendor/bin/pest -c phpunit.xml.dist",
         "test:coverage": "vendor/bin/pest -c phpunit.xml.dist --coverage --min=99",
         "test:types": "vendor/bin/pest -c phpunit.xml.dist --type-coverage --min=100",
-        "test:mutate": "vendor/bin/pest -c phpunit.xml.dist --mutate --min=25",
+        "test:mutate": "vendor/bin/pest -c phpunit.xml.dist --mutate --min=35",
         "ci": [
             "@lint:test",
             "@analyse",
